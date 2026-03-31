@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Jangan Dipencet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <button id="btn" class="btn">
+    <span class="text">jangan dipencet</span>
+    <span class="spinner"></span>
+  </button>
+
+  <script>
+    const btn = document.getElementById("btn");
+
+    btn.addEventListener("click", () => {
+      btn.classList.add("loading");
+      btn.disabled = true;
+
+      setTimeout(() => {
+        window.location.href = "success.html";
+      }, 2000);
+    });
+  </script>
+
+</body>
+</html>
